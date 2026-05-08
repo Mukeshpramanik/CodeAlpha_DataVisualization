@@ -127,7 +127,7 @@ This project was created for the Data Analytics Internship offered by CodeAlpha.
 
 ## 👨‍💻 Author
 
-**Bablu Kumar**
+**Mukesh Pramanik**
 
 - GitHub: https://github.com/Mukeshpramanik
 - LinkedIn: Add Your LinkedIn Profile Here
